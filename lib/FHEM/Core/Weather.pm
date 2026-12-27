@@ -994,13 +994,7 @@ sub WeatherAsHtmlV {
 sub ::WeatherAsHtml { goto &WeatherAsHtml }
 
 sub WeatherAsHtml {
-    my $d   = shift;
-    my $op1 = shift;
-    my $op2 = shift;
-
-    my ( $f, $items ) = _CheckOptions( $d, $op1, $op2 );
-
-    return WeatherAsHtmlV( $d, $f, $items );
+    return WeatherAsHtmlV(@_);
 }
 
 sub ::WeatherAsHtmlH { goto &WeatherAsHtmlH }
@@ -1100,21 +1094,7 @@ sub WeatherAsHtmlH {
 sub ::WeatherAsHtmlD { goto &WeatherAsHtmlD }
 
 sub WeatherAsHtmlD {
-    my $d   = shift;
-    my $op1 = shift;
-    my $op2 = shift;
-
-    my ( $f, $items ) = _CheckOptions( $d, $op1, $op2 );
-    my $ret;
-
-    if ($FW_ss) {
-        $ret = WeatherAsHtmlV( $d, $f, $items );
-    }
-    else {
-        $ret = WeatherAsHtmlH( $d, $f, $items );
-    }
-
-    return $ret;
+    return $FW_ss ? WeatherAsHtmlV(@_) : WeatherAsHtmlH(@_);
 }
 
 sub _CheckOptions {
