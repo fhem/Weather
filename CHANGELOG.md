@@ -1,4 +1,67 @@
-### chore(release): bump version to v3.2.12 (HEAD -> patch-hash-try-skalar)
+### chore(release): bump version to v2.3.4 (HEAD -> dev)
+>Tue, 29 Dec 2026 14:34:22 +0100
+
+>Author: Marko Oldenburg (fhemdevelopment@cooltux.net)
+
+>Commiter: Marko Oldenburg (fhemdevelopment@cooltux.net)
+
+Updates the module version and copyright notices for the current release cycle.
+
+- Updates version to v2.3.4 in 59_Weather.pm
+- Updates copyright year to 2027 in 59_Weather.pm and Weather.pm
+
+Signed-off-by: Marko Oldenburg <fhemdevelopment@cooltux.net>
+
+
+
+### fix(weather): count current conditions only once in HTML wrappers
+>Mon, 28 Dec 2026 00:14:15 +0900
+
+>Author: eightman999 (90958746+eightman999@users.noreply.github.com)
+
+>Commiter: eightman999 (90958746+eightman999@users.noreply.github.com)
+
+
+
+
+### feat(weather): implement exponential backoff for error handling (origin/patch-waether.pm, origin/main, origin/dev, origin/HEAD, patch-waether.pm, main)
+>Mon, 12 Oct 2026 18:47:37 +0200
+
+>Author: Marko Oldenburg (fhemdevelopment@cooltux.net)
+
+>Commiter: Marko Oldenburg (fhemdevelopment@cooltux.net)
+
+Introduces an exponential backoff strategy for failed weather updates to
+reduce load during service outages. Adds tracking for consecutive errors
+and exposes next update timestamps for better visibility.
+
+- Tracks consecutive error count per instance
+- Increases polling interval exponentially upon consecutive failures
+- Resets error counter on successful requests
+- Adds nextUpdate and nextUpdateTime to internal hash states
+
+Signed-off-by: Marko Oldenburg <fhemdevelopment@cooltux.net>
+
+
+
+### chore(release): bump version to v3.2.12 (origin/testing, testing)
+>Sun, 9 Aug 2026 15:49:08 +0200
+
+>Author: Marko Oldenburg (fhemdevelopment@cooltux.net)
+
+>Commiter: Marko Oldenburg (fhemdevelopment@cooltux.net)
+
+Increments the module version to reflect recent adjustments to
+OpenWeatherMap API precipitation data mapping.
+
+- Updates module version to v3.2.12
+- Adds release metadata to changelog
+
+Signed-off-by: Marko Oldenburg <fhemdevelopment@cooltux.net>
+
+
+
+### chore(release): bump version to v3.2.12
 >Sun, 9 Aug 2026 15:49:03 +0200
 
 >Author: Marko Oldenburg (fhemdevelopment@cooltux.net)
@@ -15,7 +78,7 @@ Signed-off-by: Marko Oldenburg <fhemdevelopment@cooltux.net>
 
 
 
-### feat(api): update openweathermap probability of precipitation mapping (origin/patch-hash-try-skalar)
+### feat(api): update openweathermap probability of precipitation mapping
 >Sun, 9 Aug 2026 15:47:33 +0200
 
 >Author: Marko Oldenburg (fhemdevelopment@cooltux.net)
@@ -33,7 +96,7 @@ Signed-off-by: Marko Oldenburg <fhemdevelopment@cooltux.net>
 
 
 
-### chore(release): bump version to v3.2.11 and update changelog (origin/testing, origin/main, origin/dev, origin/HEAD, testing, main, dev)
+### chore(release): bump version to v3.2.11 and update changelog
 >Sat, 1 Aug 2026 10:55:59 +0200
 
 >Author: Marko Oldenburg (fhemdevelopment@cooltux.net)
